@@ -1,0 +1,12 @@
+/outputs/
+/data/
+/inputs/
+/private/
+.Rhistory
+.RData
+.Rproj.user/
+__pycache__/
+*.rds
+*.Rdata
+*.h5ad
+*.docx
